@@ -1,0 +1,99 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.25rem;
+  justify-items: center;
+}
+
+.orbButton {
+  position: relative;
+  width: min(100%, 300px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 -5px 22px rgba(186, 66, 255, 0.45),
+    0 5px 22px rgba(0, 225, 255, 0.45);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.orbButton:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow:
+    0 -8px 28px rgba(186, 66, 255, 0.65),
+    0 8px 28px rgba(0, 225, 255, 0.65);
+}
+
+.orbRing {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-image: var(--gradient-brand);
+  animation: spinRing 6s linear infinite;
+}
+
+.orbButton:hover .orbRing {
+  animation-duration: 2.5s;
+}
+
+.orbInner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--color-bg-surface-elevated);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  text-align: center;
+  transition: background-color var(--transition-base);
+}
+
+.orbIcon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 0.25rem;
+  transition: transform var(--transition-base);
+}
+
+.orbButton:hover .orbIcon {
+  transform: scale(1.12);
+}
+
+.orbTitle {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.15;
+  letter-spacing: 0.03em;
+  color: var(--color-text-primary);
+}
+
+.orbMeta {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.orbYear {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  color: var(--color-text-highlight);
+}
+
+@keyframes spinRing {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

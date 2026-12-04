@@ -1,0 +1,116 @@
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core brand palette (preserved from original portfolio) */
+  --color-bg-primary: #221133;
+  --color-bg-surface: #161616;
+  --color-bg-surface-elevated: #242424;
+  --color-bg-section-dark: rgba(26, 26, 26, 0.85);
+  --color-bg-header: rgba(34, 17, 51, 0.88);
+  --color-bg-header-scrolled: rgba(34, 17, 51, 0.96);
+  --color-bg-footer: rgba(17, 8, 28, 0.88);
+  --color-bg-card: linear-gradient(180deg, rgba(17, 0, 32, 0.72) 0%, rgba(40, 44, 52, 0.92) 100%);
+  --color-bg-panel: rgba(255, 255, 255, 0.04);
+  --color-bg-modal-media: rgb(37, 37, 37);
+  --color-bg-modal-header: rgba(22, 22, 22, 0.92);
+
+  /* Tab surfaces */
+  --color-tab-bg: rgba(30, 26, 38, 0.85);
+  --color-tab-bg-hover: rgba(52, 42, 68, 0.92);
+  --color-tab-bg-active: rgba(34, 17, 51, 0.96);
+
+  /* Glassmorphism tokens */
+  --color-glass-bg: rgba(255, 255, 255, 0.08);
+  --color-glass-bg-hover: rgba(255, 255, 255, 0.13);
+  --color-glass-subcard: rgba(255, 255, 255, 0.04);
+  --color-glass-subcard-hover: rgba(255, 255, 255, 0.09);
+  --color-glass-border: rgba(255, 255, 255, 0.18);
+  --color-glass-border-strong: rgba(255, 255, 255, 0.32);
+  --color-border-subtle: rgba(255, 255, 255, 0.12);
+  --color-divider: rgba(255, 255, 255, 0.28);
+
+  --shadow-glass: 0 8px 32px rgba(31, 38, 135, 0.37);
+  --shadow-card-hover: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --color-logo-backdrop: transparent;
+
+  /* Signature gradient & accents */
+  --gradient-brand: linear-gradient(to top left, #4158D0, #C850C0, #FFCC70);
+  --gradient-brand-horizontal: linear-gradient(90deg, #4158D0, #C850C0, #FFCC70);
+  --color-accent-indigo: #4158D0;
+  --color-accent-magenta: #C850C0;
+  --color-accent-gold: #FFCC70;
+  --color-accent-purple: #6300d4;
+  --color-accent-neon-purple: #ba42ff;
+  --color-accent-cyan: #00e1ff;
+  --color-text-highlight: #FFCC70;
+
+  /* Typography colors */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #dbdbdb;
+  --color-text-muted: #a89ec9;
+
+  /* Typography scale */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & spacing */
+  --header-height: 76px;
+  --container-max-width: 1200px;
+  --section-padding-y: clamp(3.5rem, 6vw, 5.5rem);
+  --section-padding-x: clamp(1rem, 4vw, 2.5rem);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 280ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-header: 100;
+  --z-drawer: 110;
+  --z-modal: 200;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --color-bg-primary: #f4effc;
+  --color-bg-surface: #ffffff;
+  --color-bg-surface-elevated: #ffffff;
+  --color-bg-section-dark: rgba(235, 226, 250, 0.78);
+  --color-bg-header: rgba(248, 244, 255, 0.88);
+  --color-bg-header-scrolled: rgba(248, 244, 255, 0.96);
+  --color-bg-footer: rgba(234, 225, 249, 0.92);
+  --color-bg-card: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(240, 232, 252, 0.95) 100%);
+  --color-bg-panel: rgba(255, 255, 255, 0.78);
+  --color-bg-modal-media: #f0ebf8;
+  --color-bg-modal-header: #ffffff;
+
+  --color-tab-bg: rgba(255, 255, 255, 0.85);
+  --color-tab-bg-hover: rgba(243, 236, 255, 0.98);
+  --color-tab-bg-active: #ffffff;
+
+  --color-glass-bg: rgba(255, 255, 255, 0.76);
+  --color-glass-bg-hover: rgba(255, 255, 255, 0.94);
+  --color-glass-subcard: rgba(34, 17, 51, 0.04);
+  --color-glass-subcard-hover: rgba(65, 88, 208, 0.08);
+  --color-glass-border: rgba(99, 0, 212, 0.16);
+  --color-glass-border-strong: rgba(99, 0, 212, 0.34);
+  --color-border-subtle: rgba(34, 17, 51, 0.12);
+  --color-divider: rgba(34, 17, 51, 0.18);
+
+  --shadow-glass: 0 10px 32px rgba(65, 88, 208, 0.12);
+  --shadow-card-hover: 0 16px 36px rgba(65, 88, 208, 0.18);
+  --color-logo-backdrop: #221133;
+
+  --color-text-primary: #1d0f2e;
+  --color-text-secondary: #3a2a54;
+  --color-text-muted: #5c497a;
+  --color-text-highlight: #6300d4;
+}

@@ -1,0 +1,170 @@
+.section {
+  background-color: var(--color-bg-section-dark);
+  border-block: 1px solid var(--color-border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 38%) 1fr;
+  gap: clamp(1.5rem, 3.5vw, 2.5rem);
+  align-items: start;
+}
+
+.tabList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tabButton {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  width: 100%;
+  padding: 0.9rem 1.15rem;
+  text-align: left;
+  border-radius: var(--radius-md);
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--color-tab-bg), var(--color-tab-bg)) padding-box,
+    var(--color-border-subtle) border-box;
+  transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.tabButton:hover {
+  background:
+    linear-gradient(var(--color-tab-bg-hover), var(--color-tab-bg-hover)) padding-box,
+    var(--gradient-brand) border-box;
+  transform: translateX(4px);
+}
+
+.tabActive {
+  background:
+    linear-gradient(var(--color-tab-bg-active), var(--color-tab-bg-active)) padding-box,
+    var(--gradient-brand) border-box;
+  box-shadow: 0 8px 24px rgba(186, 66, 255, 0.22);
+}
+
+.tabCompany {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
+  color: var(--color-text-primary);
+}
+
+.tabPeriod {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.panel {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.logoBox {
+  flex-shrink: 0;
+  width: 78px;
+  height: 78px;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  background: var(--color-glass-subcard);
+  border: 1px solid var(--color-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.monogram {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  letter-spacing: 0.06em;
+  background-image: var(--gradient-brand);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.periodBadge {
+  display: inline-block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-text-highlight);
+  margin-bottom: 0.25rem;
+}
+
+.roleTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+}
+
+.companyName {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.highlightItem {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.highlightItem::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-image: var(--gradient-brand);
+}
+
+@media (max-width: 820px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .tabButton:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .panelHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

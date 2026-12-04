@@ -1,0 +1,50 @@
+.container {
+  padding: clamp(1.25rem, 3.5vw, 2.5rem);
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+}
+
+.courseLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 100%;
+  padding: 0.95rem 1.25rem;
+  border-radius: var(--radius-md);
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--color-bg-surface), var(--color-bg-surface)) padding-box,
+    var(--gradient-brand) border-box;
+  transition: transform var(--transition-fast), box-shadow var(--transition-base), filter var(--transition-fast);
+}
+
+.courseLink:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+  filter: brightness(1.06);
+}
+
+.courseContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.courseTitle {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.03em;
+  line-height: 1.15;
+  color: var(--color-text-primary);
+}
+
+.courseProvider {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}

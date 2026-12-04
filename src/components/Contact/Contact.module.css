@@ -1,0 +1,60 @@
+.infoCard {
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+}
+
+.addressList {
+  font-style: normal;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-glass-subcard);
+  border: 1px solid var(--color-border-subtle);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.infoItem:hover {
+  transform: translateY(-2px);
+  background: var(--color-glass-subcard-hover);
+  border-color: var(--color-glass-border-strong);
+}
+
+.iconBox {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-glass-bg);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-text-primary);
+}
+
+.infoLabel {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+}
+
+.infoValue,
+.infoLink {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  word-break: break-word;
+}
+
+.infoLink:hover {
+  color: var(--color-text-highlight);
+  text-decoration: underline;
+}

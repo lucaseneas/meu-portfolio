@@ -1,0 +1,128 @@
+.contentCard {
+  padding: clamp(1.5rem, 3.5vw, 3rem);
+}
+
+.paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  font-size: clamp(0.98rem, 1.3vw, 1.08rem);
+  color: var(--color-text-secondary);
+}
+
+.skillsSection {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.skillsTitle {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  color: var(--color-text-primary);
+}
+
+.techGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 0.75rem;
+}
+
+.techItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.7rem 0.4rem;
+  border-radius: var(--radius-md);
+  background: var(--color-glass-subcard);
+  border: 1px solid var(--color-border-subtle);
+  transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.techItem:hover {
+  transform: translateY(-4px);
+  background: var(--color-glass-subcard-hover);
+  border-color: var(--color-glass-border-strong);
+}
+
+.techIcon {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.techLabel {
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.metaGrid {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border-subtle);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 1.5rem;
+}
+
+.metaBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tagItem {
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  background: var(--color-glass-subcard);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.languageList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.languageItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-glass-subcard);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.languageName {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.languageLevel {
+  font-size: 0.84rem;
+  color: var(--color-text-highlight);
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .metaGrid {
+    grid-template-columns: 1fr;
+  }
+}
