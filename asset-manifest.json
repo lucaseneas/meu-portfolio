@@ -1,13 +1,11 @@
 {
   "files": {
-    "main.css": "/meu-portfolio/static/css/main.448a6f96.css",
-    "main.js": "/meu-portfolio/static/js/main.5afb4719.js",
-    "static/media/contactImage.png": "/meu-portfolio/static/media/contactImage.d02d590d0356734c2388.png",
+    "main.css": "/meu-portfolio/static/css/main.3e061dad.css",
+    "main.js": "/meu-portfolio/static/js/main.78424747.js",
     "static/media/DiplomaESSD.png": "/meu-portfolio/static/media/DiplomaESSD.afdaeb1325c7d050803a.png",
     "static/media/previewNarutoCard.png": "/meu-portfolio/static/media/previewNarutoCard.252f6b1d3b55f5aa7d1b.png",
     "static/media/DiplomaADS.png": "/meu-portfolio/static/media/DiplomaADS.97d1f04eed81012c709b.png",
     "static/media/certificationAZ900.png": "/meu-portfolio/static/media/certificationAZ900.74cb903338f71c58daad.png",
-    "static/media/aboutImage.png": "/meu-portfolio/static/media/aboutImage.9b18985cf129865a0217.png",
     "static/media/previewPortifolio.png": "/meu-portfolio/static/media/previewPortifolio.0b1baa6aca511fe5641c.png",
     "static/media/certificadoLaureaQuarto.JPEG": "/meu-portfolio/static/media/certificadoLaureaQuarto.afbd54c1eaf0c63b99ea.JPEG",
     "static/media/background.png": "/meu-portfolio/static/media/background.a15342915af14cf5b5fb.png",
@@ -27,11 +25,11 @@
     "static/media/decLogo.png": "/meu-portfolio/static/media/decLogo.0e63c3715637560b2e39.png",
     "static/media/DegreeIcon.png": "/meu-portfolio/static/media/DegreeIcon.35a51150dbb2c0802d8d.png",
     "index.html": "/meu-portfolio/index.html",
-    "main.448a6f96.css.map": "/meu-portfolio/static/css/main.448a6f96.css.map",
-    "main.5afb4719.js.map": "/meu-portfolio/static/js/main.5afb4719.js.map"
+    "main.3e061dad.css.map": "/meu-portfolio/static/css/main.3e061dad.css.map",
+    "main.78424747.js.map": "/meu-portfolio/static/js/main.78424747.js.map"
   },
   "entrypoints": [
-    "static/css/main.448a6f96.css",
-    "static/js/main.5afb4719.js"
+    "static/css/main.3e061dad.css",
+    "static/js/main.78424747.js"
   ]
 }
