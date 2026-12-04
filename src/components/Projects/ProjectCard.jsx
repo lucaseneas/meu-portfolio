@@ -25,7 +25,13 @@ function ProjectCard({ project, techUsedLabel, viewProjectLabel }) {
           <span className={styles.techHeading}>{techUsedLabel}</span>
           <ul className={styles.techList}>
             {technologies.map((tech) => (
-              <li key={tech.name} className={styles.techBadge} title={tech.name}>
+              <li
+                key={tech.name}
+                className={`${styles.techBadge} ${
+                  tech.needsLightBg ? styles.techBadgeLightBg : ''
+                }`}
+                title={tech.name}
+              >
                 <img
                   src={tech.icon}
                   alt={tech.name}

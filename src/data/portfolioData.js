@@ -1,28 +1,28 @@
-import previewPortfolio from '../images/projects/previewPortifolio.png';
-import previewNarutoCard from '../images/projects/previewNarutoCard.png';
-import previewEneasOS from '../images/projects/previewEneasOS.png';
-import soonImage from '../images/soon.png';
+import previewPortfolio from '../images/projects/previewPortifolio.webp';
+import previewNarutoCard from '../images/projects/previewNarutoCard.webp';
+import previewEneasOS from '../images/projects/previewEneasOS.webp';
+import soonImage from '../images/soon.webp';
 
-import degreeADS from '../images/certificados/DiplomaADS.png';
-import degreeESSD from '../images/certificados/DiplomaESSD.png';
-import degreeEC from '../images/certificados/DiplomaEC.png';
-import certificationAZ900 from '../images/certificados/certificationAZ900.png';
-import certificadoLaureaQuarto from '../images/certificados/certificadoLaureaQuarto.JPEG';
-import certificadoLaureaQuinto from '../images/certificados/certificadoLaureaQuinto.JPEG';
-import certificadoMedalhaMMDC from '../images/certificados/certificadoMedalhaMMDC.JPEG';
+import degreeADS from '../images/certificados/DiplomaADS.webp';
+import degreeESSD from '../images/certificados/DiplomaESSD.webp';
+import degreeEC from '../images/certificados/DiplomaEC.webp';
+import certificationAZ900 from '../images/certificados/certificationAZ900.webp';
+import certificadoLaureaQuarto from '../images/certificados/certificadoLaureaQuarto.webp';
+import certificadoLaureaQuinto from '../images/certificados/certificadoLaureaQuinto.webp';
+import certificadoMedalhaMMDC from '../images/certificados/certificadoMedalhaMMDC.webp';
 
-import iconEC from '../images/iconEC.png';
-import iconAZ900 from '../images/iconAZ900.png';
-import degreeIcon from '../images/DegreeIcon.png';
+import iconEC from '../images/iconEC.webp';
+import iconAZ900 from '../images/iconAZ900.webp';
+import degreeIcon from '../images/DegreeIcon.webp';
 
-import logoPalmLabs from '../images/logoPalmLabs.png';
-import tresAsesLogo from '../images/TresAsesLogo.png';
-import pmespLogo from '../images/pmespLogo.png';
-import decLogo from '../images/decLogo.png';
+import logoPalmLabs from '../images/logoPalmLabs.webp';
+import tresAsesLogo from '../images/TresAsesLogo.webp';
+import pmespLogo from '../images/pmespLogo.webp';
+import decLogo from '../images/decLogo.webp';
 
-import laureaQuintoGrau from '../images/laureaQuintoGrau.png';
-import laureaQuartoGrau from '../images/laureaQuartoGrau.png';
-import medalhaMMDC from '../images/medalhaMMDC.png';
+import laureaQuintoGrau from '../images/laureaQuintoGrau.webp';
+import laureaQuartoGrau from '../images/laureaQuartoGrau.webp';
+import medalhaMMDC from '../images/medalhaMMDC.webp';
 
 const TECH_ICONS = {
   python: {
@@ -60,6 +60,7 @@ const TECH_ICONS = {
   github: {
     name: 'GitHub',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg',
+    needsLightBg: true,
   },
   bitbucket: {
     name: 'Bitbucket',
@@ -96,6 +97,7 @@ const TECH_ICONS = {
   nextjs: {
     name: 'Next.js',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg',
+    needsLightBg: true,
   },
   docker: {
     name: 'Docker',

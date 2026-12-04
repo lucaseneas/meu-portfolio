@@ -1,4 +1,3 @@
-import '@testing-library/jest-dom';
 import { fireEvent, render, screen } from '@testing-library/react';
 import App from './App';
 
@@ -19,16 +18,18 @@ describe('Portfolio App', () => {
     expect(screen.queryByAltText(/ilustração de contato/i)).not.toBeInTheDocument();
   });
 
-  test('toggles between Portuguese and English languages', () => {
+  test('toggles between Portuguese and English languages and updates document title', () => {
     render(<App />);
 
     expect(screen.getByRole('heading', { name: /sobre mim/i })).toBeInTheDocument();
+    expect(document.title).toBe('Portfólio | Lucas Eneas');
 
     const langButton = screen.getByRole('button', { name: /mudar idioma para inglês/i });
     fireEvent.click(langButton);
 
     expect(screen.getByRole('heading', { name: /about me/i })).toBeInTheDocument();
     expect(document.documentElement).toHaveAttribute('lang', 'en');
+    expect(document.title).toBe('Portfolio | Lucas Eneas');
   });
 
   test('toggles between dark and light themes', () => {

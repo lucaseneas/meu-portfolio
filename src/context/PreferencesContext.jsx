@@ -40,6 +40,10 @@ export function PreferencesProvider({ children }) {
 
   useEffect(() => {
     document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en';
+    document.title =
+      language === 'pt'
+        ? 'Portfólio | Lucas Eneas'
+        : 'Portfolio | Lucas Eneas';
     try {
       localStorage.setItem(LANGUAGE_STORAGE_KEY, language);
     } catch {

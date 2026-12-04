@@ -49,9 +49,23 @@
   border-color: var(--color-glass-border-strong);
 }
 
+.techIconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.techIconLightBg {
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 4px;
+}
+
 .techIcon {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   object-fit: contain;
 }
 

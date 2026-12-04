@@ -29,15 +29,21 @@ function About() {
             <ul className={styles.techGrid}>
               {technologiesList.map((tech) => (
                 <li key={tech.name} className={styles.techItem}>
-                  <img
-                    className={styles.techIcon}
-                    src={tech.icon}
-                    alt={tech.name}
-                    width={36}
-                    height={36}
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <span
+                    className={`${styles.techIconWrap} ${
+                      tech.needsLightBg ? styles.techIconLightBg : ''
+                    }`}
+                  >
+                    <img
+                      className={styles.techIcon}
+                      src={tech.icon}
+                      alt={tech.name}
+                      width={36}
+                      height={36}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
                   <span className={styles.techLabel}>{tech.name}</span>
                 </li>
               ))}

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import logo from '../../images/logo.png';
+import logo from '../../images/logo.webp';
 import { localizedContent } from '../../data/portfolioData';
 import { usePreferences } from '../../context/PreferencesContext';
 import { CloseIcon, MenuIcon, MoonIcon, SunIcon } from '../Icons/Icons';

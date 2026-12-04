@@ -40,7 +40,7 @@ body::before {
   background-image:
     radial-gradient(circle at 18% 15%, rgba(65, 88, 208, 0.18), transparent 45%),
     radial-gradient(circle at 82% 75%, rgba(200, 80, 192, 0.16), transparent 45%),
-    url('../images/backgrounds/background.png');
+    url('../images/backgrounds/background.webp');
   background-position: center;
   background-repeat: repeat;
   background-size: cover;
@@ -60,7 +60,7 @@ body::before {
   body::before {
     background-image:
       radial-gradient(circle at 20% 15%, rgba(65, 88, 208, 0.2), transparent 50%),
-      url('../images/backgrounds/back5.png');
+      url('../images/backgrounds/back5.webp');
     background-size: 160%;
   }
 
